@@ -9,3 +9,9 @@
 [مقالهٔ تنظیمات مهم tsconfig.json در بلاگ وب‌کاران](https://webkaran.com/blog/typescript-tsconfig-json-guide/)
 
 [بلاگ وب‌کاران](https://webkaran.com/blog/)
+
+## راهنمای ارسال و دریافت داده با Fetch و Axios؛ کاربرد Query، Headers و Body
+
+پارامترهای فیلتر و صفحه‌بندی را کجا بفرستیم؟ چه زمانی از JSON یا FormData استفاده کنیم؟ این راهنما با مثال‌های Fetch و Axios نشان می‌دهد داده را در کدام بخش درخواست HTTP قرار دهیم و چطور پاسخ‌هایی مثل JSON، فایل و `204 No Content` را مدیریت کنیم.
+
+[مطالعهٔ مقاله در بلاگ وب‌کاران](https://webkaran.com/blog/داده-را-کجای-درخواست-http-بفرستیم%3F-راهنما/)
